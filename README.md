@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://vissionworkspace.online">
-  <img src="https://www.gitskins.com/api/section/hero?username=s4ur4b8&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F307112224%3Fu%3D92099b925bd3d387f1853b3c472000b9670ebc60%26v%3D4" alt="Saurabh Kumar — Founder @ Vission Workspace" />
+  <img src="./profile-banner-clean.png" alt="Saurabh Kumar — Founder @ Vission Workspace" />
 </a>
 
 </div>
@@ -68,7 +68,7 @@ I'm Saurabh, based in Delhi, building under **Saurdevs**. Almost all my time goe
 ## Connect
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=s4ur4b8&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F307112224%3Fu%3D92099b925bd3d387f1853b3c472000b9670ebc60%26v%3D4" alt="s4ur4b8 social visual" />
+  <img src="./profile-social-clean.png" alt="Connect with Saurabh Kumar" />
 </p>
 
 <table align="center">
@@ -82,3 +82,4 @@ I'm Saurabh, based in Delhi, building under **Saurdevs**. Almost all my time goe
 <p align="center">
   <sub>Saurabh Kumar · Founder of <a href="https://vissionworkspace.online">vissionworkspace.online</a></sub>
 </p>
+
