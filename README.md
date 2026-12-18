@@ -68,7 +68,9 @@ I'm Saurabh, based in Delhi, building under **Saurdevs**. Almost all my time goe
 ## Connect
 
 <p align="center">
-  <img src="./profile-social-clean.png" alt="Connect with Saurabh Kumar" />
+  <a href="https://github.com/s4ur4b8">
+    <img src="./profile-social-clean.png" alt="Connect with Saurabh Kumar on GitHub" />
+  </a>
 </p>
 
 <table align="center">
